@@ -26,6 +26,10 @@ Built for CI and test environments where you can't use `docker compose` or `podm
 - No systemd. Podman healthchecks are normally scheduled by systemd timers. compose2pod gates startup by polling `podman healthcheck run` directly, so `depends_on: service_healthy` works without systemd.
 - No heavy runtime. The core is stdlib-only, with no dependencies and no compiled wheels, so it installs and runs in minimal Python images.
 
+<p align="center">
+  <img src="docs/assets/compose2pod-sticker.png" alt="compose2pod sticker" width="240">
+</p>
+
 ## Requirements
 
 Podman 4.9 or newer. compose2pod accepts only forms that every Podman from 4.9 to 6.1 can
